@@ -1,0 +1,20 @@
+.input-field {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  background: #2d2d2d;
+  color: white;
+}
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+}
+.btn:hover {
+  background: #1d4ed8;
+}
